@@ -7,7 +7,7 @@
 - `yuanshen.dict.yaml` — 原神词库,共 **23176** 条词条,均带拼音
 - 词条以 bilibili「更好的原神·狛荷屋」词典(https://www.bilibili.com/toy/Komaniya)为基础,合并补充词库独有词条,二者取并集
 - 拼音结合词典官方生僻字注音与多音字修正,例如:
-  - 若陀龙王 → `re tuo long wang`(官方注音 若=rě)
+  - 若陀龙王 → `ruo tuo long wang`(官方注音 若=rě)
   - 杉木 → `sha mu`(官方注音 杉=shā)
   - 八重神子 → `ba chong shen zi`、白术 → `bai zhu`、咖喱虾 → `ga li xia`
 
