@@ -461,7 +461,7 @@ use_preset_vocabulary: false
 雪国冷汤	xue guo leng tang
 茶会序曲·花草香茶	cha hui xu qu hua cao xiang cha
 弹无虚发	dan wu xu fa
-湖畔边的雪鹄	hu pan bian de xue gu
+湖畔边的雪鹄	hu pan bian de xue hu
 风仙	feng xian
 矮灵	ai ling
 雪精	xue jing
@@ -1606,7 +1606,7 @@ use_preset_vocabulary: false
 回忆捕手留影机	hui yi bu shou liu ying ji
 悬赏证物:欺诈师的红绸	xuan shang zheng wu qi zha shi de hong chou
 悬赏证物:淑女的胸针	xuan shang zheng wu shu nv de xiong zhen
-悬赏证物:泥染的刀镡	xuan shang zheng wu ni ran de dao chan
+悬赏证物:泥染的刀镡	xuan shang zheng wu ni ran de dao xin
 爱诺的工具箱	ai nuo de gong ju xiang
 伊涅芙的工具箱	yi nie fu de gong ju xiang
 初始之翼	chu shi zhi yi
@@ -2907,8 +2907,8 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 锲纹的横脊	qie wen de heng ji
 遗迹巡弋者	yi ji xun yi zhe
 愚人众先遣队·火铳游击兵	yu ren zhong xian qian dui huo chong you ji bing
-愚人众先遣队·冰铳重卫士	yu ren zhong xian qian dui bing chong chong wei shi
-愚人众先遣队·水铳重卫士	yu ren zhong xian qian dui shui chong chong wei shi
+愚人众先遣队·冰铳重卫士	yu ren zhong xian qian dui bing chong zhong wei shi
+愚人众先遣队·水铳重卫士	yu ren zhong xian qian dui shui chong zhong wei shi
 跋掣	ba che
 黑蛇骑士·摧岩之钺	hei she qi shi cui yan zhi yue
 蕈兽	xun shou
@@ -4330,7 +4330,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 蘑菇	mo gu
 树莓	shu mei
 金鱼草	jin yu cao
-马尾	ma yi
+马尾	ma wei
 海草	hai cao
 堇瓜	jin gua
 兽肉	shou rou
@@ -6393,7 +6393,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 千岩长枪	qian yan chang qiang
 喜多院十文字	xi duo yuan shi wen zi
 渔获	yu huo
-断浪长鳍	duan lang zhang qi
+断浪长鳍	duan lang chang qi
 贯月矢	guan yue shi
 风信之锋	feng xin zhi feng
 公义的酬报	gong yi de chou bao
@@ -7372,7 +7372,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 黯雷精灵	an lei jing ling
 暗流的峡谷	an liu de xia gu
 暗昧遮目	an mei zhe mu
-暗昧遮目的障法	an mei zhe mu di zhang fa
+暗昧遮目的障法	an mei zhe mu de zhang fa
 黯色	an se
 案上田园	an shang tian yuan
 黯声回响	an sheng hui xiang
@@ -7566,7 +7566,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 白尾猫座	bai wei mao zuo
 白星黑曜	bai xing hei yao
 白星之裙	bai xing zhi qun
-白雪鹄	bai xue gu
+白雪鹄	bai xue hu
 白焰之龙	bai yan zhi long
 白曜护盾	bai yao hu dun
 白曜星魔	bai yao xing mo
@@ -7674,7 +7674,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 薄馨	bao xin
 薄雪伴流花	bao xue ban liu hua
 薄樱初绽时	bao ying chu zhan shi
-薄缘满光天目	bao yuan man guang tian mu
+薄缘满光天目	bo yuan man guang tian mu
 保安	bao an
 宝藏猎人	bao zang lie ren
 宝藏守卫	bao zang shou wei
@@ -7726,7 +7726,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 暴雪轰鸣的开幕	bao xue hong ming de kai mu
 爆炎火球	bao yan huo qiu
 暴躁的部族战士	bao zao de bu zu zhan shi
-薄缘的道与光与胤	bao yuan de dao yu guang yu yin
+薄缘的道与光与胤	bo yuan de dao yu guang yu yin
 悲剧的复写	bei ju de fu xie
 悲悯的冠冕	bei min de guan mian
 杯中遥吟之歌	bei zhong yao yin zhi ge
@@ -8006,7 +8006,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 冰套	bing tao
 冰涡之剑	bing wo zhi jian
 冰下霜花	bing xia shuang hua
-冰绡鹄影	bing xiao gu ying
+冰绡鹄影	bing xiao hu ying
 冰心破片	bing xin po pian
 冰星信标	bing xing xin biao
 冰雪往事	bing xue wang shi
@@ -8880,7 +8880,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 吹向金发武士的死亡之风	chui xiang jin fa wu shi de si wang zhi feng
 吹雪濡鹭时	chui xue ru lu shi
 锤锻的巡礼	chui duan de xun li
-垂裳端凝之夜	chui shang duan ning zhi ye
+垂裳端凝之夜	chui chang duan ning zhi ye
 垂霞	chui xia
 垂香木厨房货架	chui xiang mu chu fang huo jia
 垂香木传统地板	chui xiang mu chuan tong di ban
@@ -9555,7 +9555,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 都交给分身吧	dou jiao gei fen shen ba
 斗虫强者	dou chong qiang zhe
 斗倒御岳	dou dao yu yue
-逗留采血色	dou liu cai xie se
+逗留采血色	dou liu cai xue se
 斗士的弦音	dou shi de xian yin
 斗士急流鱼	dou shi ji liu yu
 斗士假面座	dou shi jia mian zuo
@@ -10736,13 +10736,13 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 古龙警报	gu long jing bao
 古龙科技	gu long ke ji
 古龙遗迹	gu long yi ji
-鹄鸾	gu luan
+鹄鸾	hu luan
 古洛哈莉	gu luo ha li
 古律	gu lv
 古绿洲记事	gu lv zhou ji shi
 古蒙德宗室之印	gu meng de zong shi zhi yin
 古名解放	gu ming jie fang
-鹄鸟	gu niao
+鹄鸟	hu niao
 古齐安	gu qi an
 古塞尼科夫	gu sai ni ke fu
 古树考察	gu shu kao cha
@@ -11182,8 +11182,8 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 黑铁剑	hei tie jian
 黑王鸽	hei wang ge
 黑雾诅咒	hei wu zu zhou
-黑雪鹄	hei xue gu
-黑雪鹄纪念册	hei xue gu ji nian ce
+黑雪鹄	hei xue hu
+黑雪鹄纪念册	hei xue hu ji nian ce
 黑岩厂管事	hei yan chang guan shi
 黑曜古名	hei yao gu ming
 黑曜石碑的影像	hei yao shi bei de ying xiang
@@ -12132,7 +12132,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 简居	jian ju
 简具忆旧	jian ju yi jiu
 减抗	jian kang
-简朴的璃月睡房	jian piao de li yue shui fang
+简朴的璃月睡房	jian pu de li yue shui fang
 捡起杯子	jian qi bei zi
 简式风灵作成	jian shi feng ling zuo cheng
 翦霞照水	jian xia zhao shui
@@ -12497,7 +12497,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 鲸腹中的三日夜	jing fu zhong de san ri ye
 鲸歌	jing ge
 荆冠座	jing guan zuo
-晶化尾椎	jing hua wei chui
+晶化尾椎	jing hua wei zhui
 荆棘眷属	jing ji juan shu
 荆棘之环	jing ji zhi huan
 荆棘枝桠	jing ji zhi ya
@@ -13099,7 +13099,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 孔沃	kong wo
 孔雅	kong ya
 控碟乐师	kong die yue shi
-控碟乐师重混甄选	kong die yue shi zhong hun zhen xuan
+控碟乐师重混甄选	kong die yue shi chong hun zhen xuan
 控念师	kong nian shi
 控制了香料的人	kong zhi le xiang liao de ren
 口味奇怪的料理	kou wei qi guai de liao li
@@ -14443,7 +14443,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 码头的饮品小店	ma tou de yin pin xiao dian
 码头管理员	ma tou guan li yuan
 玛维斯	ma wei si
-马尾糯米肉	ma yi nuo mi rou
+马尾糯米肉	ma wei nuo mi rou
 玛希德	ma xi de
 马西捷	ma xi jie
 马西娜	ma xi na
@@ -14952,7 +14952,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 暝视之帜	ming shi zhi zhi
 冥思者	ming si zhe
 明天交换明天	ming tian jiao huan ming tian
-明威之镡	ming wei zhi chan
+明威之镡	ming wei zhi xin
 明威之月	ming wei zhi yue
 名为故事的魔法	ming wei gu shi de mo fa
 茗乡田舍	ming xiang tian she
@@ -15301,7 +15301,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 尼南	ni nan
 尼尼	ni ni
 尼尼安涅	ni ni an nie
-泥染的刀镡	ni ran de dao chan
+泥染的刀镡	ni ran de dao xin
 霓裳画帘	ni chang hua lian
 尼什	ni shen
 猊兽	ni shou
@@ -17701,7 +17701,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 树莓薄荷饮	shu mei bo he yin
 树莓叶沫	shu mei ye mo
 树上的小嵴锋龙	shu shang de xiao ji feng long
-树梢察伺	shu shao cha ci
+树梢察伺	shu shao cha si
 树梢信步	shu shao xin bu
 庶务长	shu wu zhang
 树下的九日九夜	shu xia de jiu ri jiu ye
@@ -19170,7 +19170,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 我们的海	wo men de hai
 我们的路	wo men de lu
 我们的冒险	wo men de mao xian
-我梦雪鹄未曾有过的梦	wo meng xue gu wei ceng you guo de meng
+我梦雪鹄未曾有过的梦	wo meng xue hu wei ceng you guo de meng
 我们将共飨新生	wo men jiang gong xiang xin sheng
 我们来欢饮一杯	wo men lai huan yin yi bei
 我们是万众一体	wo men shi wan zhong yi ti
@@ -19184,8 +19184,8 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 我畏惧我在风中的怒火	wo wei ju wo zai feng zhong de nu huo
 我相信有仙子存在	wo xiang xin you xian zi cun zai
 我心爱的蒙德呀	wo xin ai de meng de ya
-我行雪鹄未曾行过的事	wo xing xue gu wei ceng xing guo de shi
-我要见证雪鹄未见之梦	wo yao jian zheng xue gu wei jian zhi meng
+我行雪鹄未曾行过的事	wo xing xue hu wei ceng xing guo de shi
+我要见证雪鹄未见之梦	wo yao jian zheng xue hu wei jian zhi meng
 我要教导你	wo yao jiao dao ni
 我要追逐呼啸的风	wo yao zhui zhu hu xiao de feng
 我也讨厌沙虫	wo ye tao yan sha chong
@@ -19790,7 +19790,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 箱纸切削术	xiang zhi qie xiao shu
 翔风剑	xiang feng jian
 祥生	xiang sheng
-翔舞翱天的黑雪鹄	xiang wu ao tian de hei xue gu
+翔舞翱天的黑雪鹄	xiang wu ao tian de hei xue hu
 祥烟瑞气	xiang yan rui qi
 祥云宛虹飞缎柱衣	xiang yun wan hong fei duan zhu yi
 响太	xiang tai
@@ -20101,8 +20101,8 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 星之楔	xing zhi xie
 星之钥	xing zhi yao
 星状带棱多用瓶	xing zhuang dai leng duo yong ping
-行道灌木	hang dao guan mu
-行道乔木	hang dao qiao mu
+行道灌木	xing dao guan mu
+行道乔木	xing dao qiao mu
 行动派侦探出击	xing dong pai zhen tan chu ji
 行度誓惩	xing du shi cheng
 行幡鸣弦	xing fan ming xian
@@ -20121,7 +20121,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 形与味迸发	xing yu wei beng fa
 行远升高	xing yuan sheng gao
 醒灵擂震	xing ling lei zhen
-醒目的标语	xing mu di biao yu
+醒目的标语	xing mu de biao yu
 醒狮座	xing shi zuo
 醒兽锐行	xing shou rui xing
 醒意汤泉	xing yi tang quan
@@ -20315,15 +20315,15 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 雪翅雁夫人	xue chi yan fu ren
 雪地丘丘人	xue di qiu qiu ren
 雪地犬	xue di quan
-雪鹄	xue gu
-雪鹄背脊	xue gu bei ji
-雪鹄变奏	xue gu bian zou
-雪鹄的礼赞	xue gu di li zan
-雪鹄的终幕舞	xue gu di zhong mu wu
-雪鹄之梦	xue gu zhi meng
-雪鹄之舞	xue gu zhi wu
-雪鹄缀羽	xue gu zhui yu
-雪鹄座	xue gu zuo
+雪鹄	xue hu
+雪鹄背脊	xue hu bei ji
+雪鹄变奏	xue hu bian zou
+雪鹄的礼赞	xue hu de li zan
+雪鹄的终幕舞	xue hu de zhong mu wu
+雪鹄之梦	xue hu zhi meng
+雪鹄之舞	xue hu zhi wu
+雪鹄缀羽	xue hu zhui yu
+雪鹄座	xue hu zuo
 雪怪伯	xue guai bo
 雪国的妖精	xue guo de yao jing
 雪国钓鱼王者的权杖	xue guo diao yu wang zhe de quan zhang
@@ -21193,7 +21193,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 抑扬的吟咏	yi yang de yin yong
 熠熠烟蕊	yi yi yan rui
 异兆	yi zhao
-异质的树髓	yi zhi di shu sui
+异质的树髓	yi zhi de shu sui
 益智海域	yi zhi hai yu
 异种的期许	yi zhong de qi xu
 异种蘑菇	yi zhong mo gu
@@ -22673,7 +22673,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 智慧之城的金财	zhi hui zhi cheng de jin cai
 智慧之城的美馔	zhi hui zhi cheng de mei zhuan
 智慧之城的宁康	zhi hui zhi cheng de ning kang
-智慧之城的勤朴	zhi hui zhi cheng de qin piao
+智慧之城的勤朴	zhi hui zhi cheng de qin pu
 智慧之城的轻盾	zhi hui zhi cheng de qing dun
 智慧之城的青屏	zhi hui zhi cheng de qing ping
 智慧之城的丝缕	zhi hui zhi cheng de si lv
@@ -22882,7 +22882,7 @@ I·伊万诺夫娜·N	yi wan nuo fu na
 朱亚尼	zhu ya ni
 诸曜饬令	zhu yao chi ling
 诸叶辨通	zhu ye bian tong
-朱殷石	zhu yin shi
+朱殷石	zhu yan shi
 朱英甘露	zhu ying gan lu
 诸英杰	zhu ying jie
 诸愿百眼	zhu yuan bai yan
