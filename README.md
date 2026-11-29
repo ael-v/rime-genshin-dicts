@@ -16,7 +16,7 @@
 
 ```
 艾弗提尔维特	ai fu ti er wei te
-若陀龙王	re tuo long wang
+若陀龙王	ruo tuo long wang
 八重神子	ba chong shen zi
 ```
 
