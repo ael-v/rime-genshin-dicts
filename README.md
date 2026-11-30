@@ -5,7 +5,7 @@
 ## 简介
 
 - `yuanshen.dict.yaml` — 原神词库,共 **23176** 条词条,均带拼音
-- 词条以自编词库为基础,用 bilibili「更好的原神·狛荷屋」词典(https://www.bilibili.com/toy/Komaniya)补充合并,二者取并集
+- 词条以自编词库为基础,用 [bilibili「更好的原神·狛荷屋」词典](https://www.bilibili.com/toy/Komaniya) 补充合并,二者取并集
 - 拼音结合词典官方生僻字注音与多音字修正,例如:
   - 杉木 → `sha mu`(官方注音 杉=shā)
   - 八重神子 → `ba chong shen zi`、白术 → `bai zhu`、咖喱虾 → `ga li xia`
